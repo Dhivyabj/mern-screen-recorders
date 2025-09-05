@@ -1,12 +1,22 @@
-# React + Vite
+MERN Screen Recorder App
+This is a full-stack screen recording web application built using the MERN stack (MongoDB, Express, React, Node.js) and deployed with Vercel for the frontend and Render for the backend.
+The app allows users to record their screen using the MediaRecorder API, view a live timer during recording, upload the recorded video to a backend server, and play it back through a responsive and accessible interface. 
+Uploaded videos are stored in cloud storage (e.g., Cloudinary), and their URLs are saved in a SQL database for retrieval. 
+The frontend is built with React 19 and Vite, while the backend uses Express with Multer for handling file uploads. The project is tested using Thunder Client and RapidAPI Client, and supports local development with simple setup commands.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+To run locally, clone the repository, install dependencies in both the frontend and backend folders, and start the servers using npm run dev and node server.js respectively. Environment variables such as VITE_API_URL, CLOUDINARY_URL, and DATABASE_URL should be configured appropriately
+The full source code is available at https://github.com/Dhivyabj/mern-screen-recorder, and the project is licensed under MIT.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ Features
+- Record screen using MediaRecorder API
+- Live timer during recording
+- Upload recorded video to backend
+- Store video URL in SQL database
+- Playback uploaded recordings
+- Responsive UI with accessibility support
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
